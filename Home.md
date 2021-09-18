@@ -2,7 +2,7 @@
 
 This is a hard fork of the https://github.com/envoyproxy/envoyproxy.github.io/ repo
 
-It has had the following commands applied in order to fix the size/diff issues in the original:
+It has had ~the following commands applied in order to fix the size/diff issues in the original:
 
 ```console
 
