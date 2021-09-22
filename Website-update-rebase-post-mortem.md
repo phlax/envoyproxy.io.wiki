@@ -19,6 +19,7 @@
 
 ### further actions
 
+- updated build image and python versions
 - disabled form processing as this is slowing down publishing and its not used afaict
 - the v slow publishing is mostly due to minimizing the assets for all of the published docs versions, this could probs be resolved:
   - manually minimize all of the assets for historical versions
