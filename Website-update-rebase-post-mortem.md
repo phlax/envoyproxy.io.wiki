@@ -31,6 +31,12 @@
 
 ### other comments
 
-- netlify has some issues of its own - for example, on one of my PRs it showed a link to a ~random other netlify account (team memebers personal site afaict)
+- netlify has some issues of its own:
+  - on one of my PRs it showed a link to a ~random other netlify account (team memebers personal site afaict)
+  - builds can just hang
+- im not sure if the problem we had last week with netlify was actually caused by download size from repo, it may have been caused by size/timeout uploading the site once processed. I think this partly because when i tried to build the cloned site it failed similarly - the only thing i could do to make it work was prevent it copying out the historical versions.
+
+
+
 
 
