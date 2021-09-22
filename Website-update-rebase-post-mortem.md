@@ -25,6 +25,7 @@
   - add a minimizer in the sphinx build so new release versions are pre minimized
   - add a minimizer in netlify so that the latest docs builds are minimized
   - disable netlify minimizer
+  - (add py lib to wrap minimizer tools in envoy/website ci)
 - reduce size of assets, eg logo which is copied many times is quite large - possibly replace with svgs in some cases
 - updated ruby version and gems, resolved dependabot critical/high sev vulns
 - add some better testing to prevent broken builds, and alert when they happen
