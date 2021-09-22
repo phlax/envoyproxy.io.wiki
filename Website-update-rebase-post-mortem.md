@@ -17,4 +17,9 @@
 - PR to fix issues on Envoy side raised
 - last published docs discovery added to website builder script
 
+### further actions
+
+- disabled form processing as this is slowing down publishing and its not used afaict
+
+
 
