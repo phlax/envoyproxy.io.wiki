@@ -4,6 +4,7 @@
 
 - size of existing repo made cost (time/resources) of doing anything prohibitive
 - difficulty of testing Envoy postsubmit scripts ahead of time
+- slow publishing time on netlify (not sure if this is due to large number of docs or some other post-processing issue. Either way, im thinking we can figure out how to speed this up a bit)
 
 ### issues on the day
 
