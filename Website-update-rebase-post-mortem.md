@@ -28,7 +28,7 @@
 - reduce size of assets, eg logo which is copied many times is quite large - possibly replace with svgs in some cases
 - updated ruby version and gems, resolved dependabot critical/high sev vulns
 - add some better testing to prevent broken builds, and alert when they happen
-- site broke again, not exactly clear why...
+- site broke again, not exactly clear why... (afaict there is a problem with netlify cache, builds fail/hang if you dont clear it, investigating further)
 
 ### other comments
 
